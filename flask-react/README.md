@@ -4,11 +4,11 @@ Flask 백엔드와 React 프론트엔드로 구성한 포트원 결제 샘플 �
 
 ## 사전 준비
 
-샘플 프로젝트는 Node.js v20 이상과 Python 3.9 이상을 기준으로 작성되었습니다.
+샘플 프로젝트는 Node.js v22.12 이상과 Python 3.9 이상을 기준으로 작성되었습니다.
 
 ```bash
 $ node --version
-v20.16.0
+v22.12.0
 $ python --version
 Python 3.9.19
 ```
