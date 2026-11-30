@@ -4,11 +4,11 @@ Spring Boot 백엔드에 React 프론트엔드로 구성한 포트원 결제 샘
 
 ## 사전 준비
 
-샘플 프로젝트는 Node.js v20과 Java 21 기준으로 작성되었습니다.
+샘플 프로젝트는 Node.js v22.12 이상과 Java 21 기준으로 작성되었습니다.
 
 ```bash
 $ node --version
-v20.16.0
+v22.12.0
 $ java -version
 openjdk version "21.0.2" 2024-07-16
 ```

@@ -12,21 +12,21 @@
   "dependencies": {
     "@portone/browser-sdk": "^0.0.10",
     "@portone/server-sdk": "^0.7.0",
-    "body-parser": "^1.20.2",
+    "body-parser": "^2.4.0",
     "express": "^4.19.2",
-    "react": "^18.3.1",
-    "react-dom": "^18.3.1"
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
   },
   "devDependencies": {
-    "@types/react": "^18.3.4",
-    "@types/react-dom": "^18.3.0",
-    "@vitejs/plugin-react": "^4.3.1",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^6.3.0",
     "concurrently": "^8.2.2",
     "dotenv-flow": "^4.1.0",
     "prettier": "^3.3.3",
-    "vite": "^5.4.2"
+    "vite": "^8.4.0"
   },
   "engines": {
-    "node": ">=20"
+    "node": "^20.19.0 || >=22.12.0"
   }
 }

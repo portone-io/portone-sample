@@ -1,10 +1,4 @@
 version: 2
-multi-ecosystem-groups:
-  samples:
-    schedule:
-      interval: daily
-    commit-message:
-      prefix: 'chore'
 updates:
   - package-ecosystem: npm
     directories:
@@ -19,55 +13,57 @@ updates:
     ignore:
       - dependency-name: '@portone-io/*'
       - dependency-name: '@portone/*'
-    multi-ecosystem-group: samples
-    patterns: ['*']
+    schedule:
+      interval: daily
     cooldown:
       default-days: 7
     groups:
-      npm-security:
-        applies-to: security-updates
-        patterns: ['*']
+      npm-minor-patch:
+        update-types:
+          - minor
+          - patch
+    commit-message:
+      prefix: 'chore'
   - package-ecosystem: docker
     directory: /ruby-on-rails-html
-    multi-ecosystem-group: samples
-    patterns: ['*']
+    schedule:
+      interval: daily
     cooldown:
       default-days: 7
     groups:
-      docker-security:
-        applies-to: security-updates
-        patterns: ['*']
+      docker-minor-patch:
+        update-types:
+          - minor
+          - patch
+    commit-message:
+      prefix: 'chore'
   - package-ecosystem: pip
     directories:
       - /fastapi-html
       - /fastapi-react
       - /flask-html
       - /flask-react
-    multi-ecosystem-group: samples
-    patterns: ['*']
+    schedule:
+      interval: daily
     cooldown:
       default-days: 7
     groups:
-      pip-security:
-        applies-to: security-updates
-        patterns: ['*']
+      pip-minor-patch:
+        update-types:
+          - minor
+          - patch
+    commit-message:
+      prefix: 'chore'
   - package-ecosystem: pub
     directory: /flutter
-    multi-ecosystem-group: samples
-    patterns: ['*']
+    schedule:
+      interval: daily
     cooldown:
       default-days: 7
     groups:
-      pub-security:
-        applies-to: security-updates
-        patterns: ['*']
-  - package-ecosystem: bundler
-    directory: /ruby-on-rails-html
-    multi-ecosystem-group: samples
-    patterns: ['*']
-    cooldown:
-      default-days: 7
-    groups:
-      bundler-security:
-        applies-to: security-updates
-        patterns: ['*']
+      pub-minor-patch:
+        update-types:
+          - minor
+          - patch
+    commit-message:
+      prefix: 'chore'
