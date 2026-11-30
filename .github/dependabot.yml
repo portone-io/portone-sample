@@ -1,4 +1,10 @@
 version: 2
+multi-ecosystem-groups:
+  samples:
+    schedule:
+      interval: daily
+    commit-message:
+      prefix: 'chore'
 updates:
   - package-ecosystem: npm
     directories:
@@ -13,57 +19,55 @@ updates:
     ignore:
       - dependency-name: '@portone-io/*'
       - dependency-name: '@portone/*'
-    schedule:
-      interval: daily
+    multi-ecosystem-group: samples
+    patterns: ['*']
     cooldown:
       default-days: 7
     groups:
-      npm-minor-patch:
-        update-types:
-          - minor
-          - patch
-    commit-message:
-      prefix: 'chore'
+      npm-security:
+        applies-to: security-updates
+        patterns: ['*']
   - package-ecosystem: docker
     directory: /ruby-on-rails-html
-    schedule:
-      interval: daily
+    multi-ecosystem-group: samples
+    patterns: ['*']
     cooldown:
       default-days: 7
     groups:
-      docker-minor-patch:
-        update-types:
-          - minor
-          - patch
-    commit-message:
-      prefix: 'chore'
+      docker-security:
+        applies-to: security-updates
+        patterns: ['*']
   - package-ecosystem: pip
     directories:
       - /fastapi-html
       - /fastapi-react
       - /flask-html
       - /flask-react
-    schedule:
-      interval: daily
+    multi-ecosystem-group: samples
+    patterns: ['*']
     cooldown:
       default-days: 7
     groups:
-      pip-minor-patch:
-        update-types:
-          - minor
-          - patch
-    commit-message:
-      prefix: 'chore'
+      pip-security:
+        applies-to: security-updates
+        patterns: ['*']
   - package-ecosystem: pub
     directory: /flutter
-    schedule:
-      interval: daily
+    multi-ecosystem-group: samples
+    patterns: ['*']
     cooldown:
       default-days: 7
     groups:
-      pub-minor-patch:
-        update-types:
-          - minor
-          - patch
-    commit-message:
-      prefix: 'chore'
+      pub-security:
+        applies-to: security-updates
+        patterns: ['*']
+  - package-ecosystem: bundler
+    directory: /ruby-on-rails-html
+    multi-ecosystem-group: samples
+    patterns: ['*']
+    cooldown:
+      default-days: 7
+    groups:
+      bundler-security:
+        applies-to: security-updates
+        patterns: ['*']
